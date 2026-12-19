@@ -11,7 +11,7 @@
 ## Education
 
 <p align="center">
-<a href="https://www.imperial.ac.uk/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ic-dark.svg?v=2"><img width="100%" src="./assets/ic-light.svg?v=2" alt="Imperial College London · MSc Applied Computational Science and Engineering · London, United Kingdom · Expected Sep 2027"></picture></a>
+<a href="https://www.imperial.ac.uk/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/imperial-london-dark.svg"><img width="100%" src="./assets/imperial-london-light.svg" alt="Imperial College London · MSc Applied Computational Science and Engineering · London, United Kingdom · Expected Sep 2027"></picture></a>
 </p>
 
 <p align="center">
